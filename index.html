@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alien Worlds Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="start-screen">
+    <main class="game-container">
+        <h1>Alien Worlds</h1>
+
+        <div id="coin" class="coin" aria-hidden="true">
+            <span></span>
+        </div>
+
+        <div id="coin-effects" class="coin-effects" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <div id="coin-slot" class="coin-slot" aria-hidden="true"></div>
+
+        <p id="insert-coin" class="insert-coin-text">Insert coin to begin</p>
+
+        <button id="start-button" class="button" type="button" onclick="startGame()">
+            Start Game
+        </button>
+
+        <div id="game"></div>
+
+        <div id="progress-container" aria-label="Question progress">
+            <div id="progress-bar"></div>
+        </div>
+
+        <audio id="background-music" loop>
+            <source src="audio/lofiewme-pixel-fantasia-355123.mp3" type="audio/mpeg">
+        </audio>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
