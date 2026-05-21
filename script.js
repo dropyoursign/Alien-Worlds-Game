@@ -4,12 +4,12 @@
 
 const questions = [
     {
-        question: "Your protein shows high flexibility, reduced ionic interactions and low thermal stability. What type of adaptation does it have?",
+        question: "Your protein shows high flexibility and reduced ionic interactions. What type of adaptation does it have?",
         options: [
-            { text: "Psychrophilic adaptation", correct: true },
+            { text: "Acidic adaptation", correct: false },
             { text: "Thermophilic adaptation", correct: false },
-            { text: "Halophilic adaptation", correct: false },
-            { text: "Radiation-resistant adaptation", correct: false }
+            { text: "Radiation resistant adaptation", correct: false },
+            { text: "Psychrophilic adaptation", correct: true }
         ],
         image: "images/psychrophile.png"
     },
@@ -26,40 +26,40 @@ const questions = [
     {
         question: "Which microorganism is famous for extreme resistance to radiation and DNA damage?",
         options: [
-            { text: "Deinococcus radiodurans", correct: true },
+            { text: "Thermotoga neapolitana", correct: false },
             { text: "Pyrococcus furiosus", correct: false },
             { text: "Halobacterium salinarum", correct: false },
-            { text: "Psychromonas ingrahamii", correct: false }
+            { text: "Deinococcus radiodurans", correct: true }
         ],
         image: "images/deinococcus.png"
     },
     {
-        question: "A protein has a highly acidic surface and remains stable in extremely salty environments. Which organism probably contains it?",
+        question: "A protein has a highly acidic surface, which helps the protein be surrounded by a layer of water. Which environment is it adapted to?",
         options: [
-            { text: "Halophilic archaeon", correct: true },
-            { text: "Thermophilic bacterium", correct: false },
-            { text: "Psychrophilic cyanobacterium", correct: false },
-            { text: "Methanogenic archaeon", correct: false }
+            { text: "Thermophilic environment", correct: false },
+            { text: "Halophilic environment", correct: true },
+            { text: "Psychrophilic environment", correct: false },
+            { text: "Methanogenic environment", correct: false }
         ],
         image: "images/halophile.png"
     },
     {
         question: "Your microorganism has flexible enzymes, pressure-tolerant proteins and anaerobic metabolism. Which alien world is the BEST candidate?",
         options: [
-            { text: "Europa", correct: true },
+            { text: "Venus atmosphere", correct: false },
             { text: "Mercury", correct: false },
-            { text: "Venus surface", correct: false },
+            { text: "Europa - Saturn icy moon", correct: true },
             { text: "Earth desert", correct: false }
         ],
         image: "images/europa.png"
     },
     {
-        question: "This organism thrives in acidic sulfur-rich environments and resists oxidative stress. Where could it potentially survive?",
+        question: "This organism thrives in acidic, sulfur-rich environments and resists oxidative stress. Where could it potentially survive?",
         options: [
-            { text: "Venus clouds", correct: true },
+            { text: "Titan methane lakes", correct: false },
             { text: "Mars polar caps", correct: false },
-            { text: "Europa ice crust", correct: false },
-            { text: "Titan methane lakes", correct: false }
+            { text: "Venus clouds", correct: true },
+            { text: "Mercury", correct: false }
         ],
         image: "images/venus.png"
     },
@@ -76,29 +76,29 @@ const questions = [
     {
         question: "Which adaptation would be MOST useful for surviving on the surface of Mars?",
         options: [
-            { text: "Strong DNA repair systems", correct: true },
+            { text: "Stress response to high metals concentration", correct: false },
             { text: "Photosynthesis", correct: false },
-            { text: "High membrane fluidity", correct: false },
+            { text: "Strong DNA repair systems", correct: true },
             { text: "Salt-dependent enzymes", correct: false }
         ],
         image: "images/mars.png"
     },
     {
-        question: "A microorganism uses sulfur metabolism, grows without oxygen and tolerates high pressure. Where is it MOST likely found?",
+        question: "Which microorganism would be MOST likely to survive in the methane-rich lakes of Titan?",
         options: [
-            { text: "Hydrothermal vent systems", correct: true },
-            { text: "Tropical forest soils", correct: false },
-            { text: "Surface freshwater lakes", correct: false },
-            { text: "Dry desert rocks", correct: false }
+            { text: "A psychrophilic methanogen tolerant to extreme cold", correct: true }, 
+            { text: "A photosynthetic cyanobacterium requiring sunlight", correct: false }, 
+            { text: "A thermophilic bacterium living in boiling springs", correct: false }, 
+            { text: "A plant-associated nitrogen-fixing bacterium", correct: false }
         ],
         image: "images/vent.png"
     },
     {
         question: "FINAL MISSION: You must colonize an alien ocean world. Which combination gives you the highest chance of success?",
         options: [
+            { text: "High UV sensitivity + rigid membranes + low salinity tolerance", correct: false },
             { text: "Psychrophilic enzymes + pressure tolerance + anaerobic metabolism", correct: true },
             { text: "Photosynthesis + oxygen respiration + thermal instability", correct: false },
-            { text: "High UV sensitivity + rigid membranes + low salinity tolerance", correct: false },
             { text: "Weak DNA repair + heat-sensitive proteins + aerobic metabolism", correct: false }
         ],
         image: "images/finalplanet.png"
